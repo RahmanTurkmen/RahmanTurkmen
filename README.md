@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt="Rahman Türkmen — Full Stack Developer &amp; Designer. Available for freelance work and a 2027 internship." />
+<img src="assets/hero.svg" width="100%" alt="Rahman Türkmen - Full Stack Developer &amp; Designer. Available for freelance work and a 2027 internship." />
 
 <sub>
 <a href="https://rahmanturkmen.com/"><b>rahmanturkmen.com</b></a>
@@ -20,9 +20,9 @@
 
 </div>
 
-<img src="assets/headers/about.svg" width="100%" alt="01 — About" />
+<img src="assets/headers/about.svg" width="100%" alt="01 - About" />
 
-I design the screen, build the API behind it and tune the motion until it feels right — one person on the whole path from a Figma frame to a production deploy. I work under the studio name **r11n**: websites, web apps and custom APIs, with motion design that sticks.
+I design the screen, build the API behind it and tune the motion until it feels right - one person on the whole path from a Figma frame to a production deploy. I work under the studio name **r11n**: websites, web apps and custom APIs, with motion design that sticks.
 
 I care about the parts people feel but rarely name: a cart that survives a refresh, a promotions engine backed by unit tests, an installer that updates itself, a page that still reads well when animations are turned off.
 
@@ -49,48 +49,28 @@ I care about the parts people feel but rarely name: a cart that survives a refre
 </tr>
 </table>
 
-<img src="assets/headers/stack.svg" width="100%" alt="02 — Tech stack" />
+<img src="assets/headers/stack.svg" width="100%" alt="02 - Tech stack" />
 
 <div align="center">
 <img src="assets/stack.svg" width="100%" alt="Tech stack. Languages: TypeScript, JavaScript, Python, PHP, HTML, CSS. Frontend: React, Next.js, Vue, Nuxt, Three.js, Vite, Pinia. Backend and data: Node.js, Symfony, Prisma, PostgreSQL, MariaDB, REST APIs. Desktop and tooling: Electron, Git, GitHub Actions, Vitest, Docker, Vercel, Textual, Rich. Design and motion: Figma, Adobe Creative Suite, UI/UX, motion design." />
 </div>
 
-<img src="assets/headers/work.svg" width="100%" alt="03 — Selected work" />
+<img src="assets/headers/work.svg" width="100%" alt="03 - Selected work" />
 
-<a href="https://rahmanturkmen.com/realisations/forge"><img src="assets/projects/forge.svg" width="100%" alt="Forge — a desktop coding agent that works inside your projects, powered by OpenRouter's free AI models. Electron, React, TypeScript, Vite, Node.js." /></a>
+<a href="https://rahmanturkmen.com/realisations/forge"><img src="assets/projects/forge.svg" width="100%" alt="Forge - a desktop coding agent that works inside your projects, powered by OpenRouter's free AI models. Electron, React, TypeScript, Vite, Node.js." /></a>
 <p align="center"><sub>
 <a href="https://rahmanturkmen.com/realisations/forge">Case study ↗</a> &nbsp;·&nbsp;
 <a href="https://github.com/RahmanTurkmen/forge-releases/releases/latest">Download for Windows ↗</a> &nbsp;·&nbsp;
 Source is private; installers and updates are public.
 </sub></p>
 
-<a href="https://champashop-psi.vercel.app/"><img src="assets/projects/champashop.svg" width="100%" alt="ChampaShop — storefront for a fictional shop built with Nuxt 4, Vue 3, TypeScript, Pinia and Vitest." /></a>
-<p align="center"><sub>
-<a href="https://champashop-psi.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp;
-<a href="https://github.com/RahmanTurkmen/ChampaShop">Repository ↗</a>
-</sub></p>
-
-<a href="https://out-brown-eta.vercel.app"><img src="assets/projects/out.svg" width="100%" alt="OUT! — public site, player questionnaire and team dashboard collecting feedback for the game OUT!. Next.js 16, React 19, Prisma, PostgreSQL, Three.js." /></a>
-<p align="center"><sub>
-<a href="https://out-brown-eta.vercel.app">Live site ↗</a> &nbsp;·&nbsp;
-<a href="https://github.com/RahmanTurkmen/ws501-site">Repository ↗</a>
-</sub></p>
-
-<a href="https://rahmanturkmen.com/realisations/ghpull"><img src="assets/projects/ghpull.svg" width="100%" alt="GHPull — an animated, Galaxy-themed terminal client for GitHub. Python, Textual, Rich, GitHub REST API." /></a>
+<a href="https://rahmanturkmen.com/realisations/ghpull"><img src="assets/projects/ghpull.svg" width="100%" alt="GHPull - an animated, Galaxy-themed terminal client for GitHub. Python, Textual, Rich, GitHub REST API." /></a>
 <p align="center"><sub>
 <a href="https://rahmanturkmen.com/realisations/ghpull">Case study ↗</a> &nbsp;·&nbsp;
 <a href="https://github.com/RahmanTurkmen/ghpull-releases/releases/latest">Download ↗</a>
 </sub></p>
 
-<a href="https://github.com/RahmanTurkmen/axiom-agency"><img src="assets/projects/axiom.svg" width="100%" alt="AXIOM — showcase site for a fictional development agency, built in HTML, CSS and vanilla JavaScript." /></a>
-<p align="center"><sub>
-<a href="https://github.com/RahmanTurkmen/axiom-agency">Repository ↗</a> &nbsp;·&nbsp;
-<a href="https://rahmanturkmen.com/realisations/axiom-agence-dev">Case study ↗</a>
-</sub></p>
-
-<sub><b>Also on GitHub:</b> <a href="https://github.com/RahmanTurkmen/RHash">RHash</a>, a Python CLI that encrypts messages with Argon2id key derivation, AES-256-GCM and an extra HMAC-SHA256 integrity check.</sub>
-
-<img src="assets/headers/activity.svg" width="100%" alt="04 — Activity" />
+<img src="assets/headers/activity.svg" width="100%" alt="04 - Activity" />
 
 <div align="center">
 <img src="assets/stats/overview.svg" width="100%" alt="GitHub overview for the last 12 months: contributions, commits, pull requests, public repositories and contribution streak." />
@@ -100,7 +80,7 @@ Source is private; installers and updates are public.
 
 <sub>Generated straight from the GitHub API and stored in this repository. No third-party stats service, so nothing here goes blank when one goes down.</sub>
 
-<img src="assets/headers/contact.svg" width="100%" alt="05 — Contact" />
+<img src="assets/headers/contact.svg" width="100%" alt="05 - Contact" />
 
 Have a project, a question or an internship offer? I reply within 48 hours.
 
