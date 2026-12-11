@@ -78,7 +78,7 @@ Source is private; installers and updates are public.
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats/languages.svg"><img src="assets/light/stats/languages.svg" width="100%" alt="Share of code by language across public repositories." /></picture>
 </div>
 
-<sub>Generated straight from the GitHub API and stored in this repository. No third-party stats service, so nothing here goes blank when one goes down.</sub>
+<sub>Refreshed every day by a GitHub Action straight from the GitHub API. No third-party stats service, so nothing here goes blank when one goes down.</sub>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/headers/contact.svg"><img src="assets/light/headers/contact.svg" width="100%" alt="05 - Contact" /></picture>
 

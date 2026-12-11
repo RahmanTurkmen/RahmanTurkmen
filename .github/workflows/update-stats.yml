@@ -1,0 +1,57 @@
+name: Update stats
+
+# Rebuilds assets/{light,dark}/stats/*.svg from the GitHub GraphQL API.
+# Needs no configuration: the built-in GITHUB_TOKEN is enough.
+# Optional: add a STATS_TOKEN secret (see docs/SETUP.md) to also count
+# contributions to private repositories.
+
+on:
+  schedule:
+    - cron: "23 4 * * *" # once a day, 04:23 UTC
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/stats/generate_stats.py"
+      - ".github/stats/**"
+      - ".github/workflows/update-stats.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-stats
+  cancel-in-progress: true
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install fontTools
+        run: pip install "fonttools==4.58.1"
+
+      - name: Generate stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN || secrets.GITHUB_TOKEN }}
+        run: |
+          THEME=light python .github/stats/generate_stats.py "${{ github.repository_owner }}"
+          THEME=dark python .github/stats/generate_stats.py "${{ github.repository_owner }}"
+
+      - name: Commit if changed
+        run: |
+          git add assets/light/stats assets/dark/stats
+          if git diff --cached --quiet; then
+            echo "Stats unchanged."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(stats): refresh activity dashboard"
+          git push
